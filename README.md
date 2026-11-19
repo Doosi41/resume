@@ -19,8 +19,8 @@
 <br>
 
 <p align="center">
-  <i>«Real artists ship.»</i><br>
-  <sub>— Steve Jobs</sub>
+  <i>«Talk is cheap. Show me the code.»</i><br>
+  <sub>— Linus Torvalds</sub>
 </p>
 
 <br>
@@ -86,7 +86,7 @@
 <br>
 <br>
 
-<img src="assets/footer.svg" alt="Stay hungry. Stay foolish. — Steve Jobs, 1955–2011" width="100%">
+<img src="assets/footer.svg" alt="Talk is cheap. Show me the code. — Linus Torvalds" width="100%">
 
 <p align="center">
   <sub>© 2026 Altay Abdurakhim &nbsp;·&nbsp; <a href="https://abdussi-resume.vercel.app">abdussi-resume.vercel.app</a></sub>
