@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Алтай Абдурахим — Python-бэкенд, Telegram-боты и приложения с ИИ</title>
-    <meta name="description" content="Портфолио Алтая Абдурахима: техлид стартапа, Python-бэкенд на Django и FastAPI, Telegram-боты и приложения с ИИ. Участник ICPC NERC — Kyrgyzstan Regional 2026.">
+    <title data-i18n="pageTitle">Altai Abdurakhim — Python Backend, Telegram Bots &amp; AI Apps</title>
+    <meta name="description" content="Portfolio of Altai Abdurakhim: startup tech lead, Python backend with Django and FastAPI, Telegram bots and AI apps. ICPC NERC — Kyrgyzstan Regional 2026 participant." data-i18n-content="pageDescription">
     <meta name="theme-color" content="#000000">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,12 +16,18 @@
     <nav class="navbar">
         <a href="#top" class="logo">ab.dussi</a>
         <ul class="nav-links">
-            <li><a href="#projects">Проекты</a></li>
-            <li><a href="#stack">Стек</a></li>
-            <li><a href="#now">Сейчас</a></li>
-            <li><a href="#log">Опыт</a></li>
+            <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+            <li><a href="#stack" data-i18n="navStack">Stack</a></li>
+            <li><a href="#now" data-i18n="navNow">Now</a></li>
+            <li><a href="#log" data-i18n="navExperience">Experience</a></li>
         </ul>
-        <a href="#contact" class="nav-cta">Контакты</a>
+        <div class="nav-actions">
+            <div class="language-switch" role="group" aria-label="Language" data-i18n-aria-label="language">
+                <button type="button" class="language-option is-active" data-language="en" aria-pressed="true">EN</button>
+                <button type="button" class="language-option" data-language="ru" aria-pressed="false">RU</button>
+            </div>
+            <a href="#contact" class="nav-cta" data-i18n="navContact">Contact</a>
+        </div>
     </nav>
 
     <main>
@@ -36,36 +42,35 @@
                 <div class="island" aria-hidden="true">
                     <span class="island-content">
                         <svg class="island-spark" viewBox="0 0 24 24"><defs><linearGradient id="spark" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff9f0a"/><stop offset="0.35" stop-color="#ff375f"/><stop offset="0.7" stop-color="#bf5af2"/><stop offset="1" stop-color="#0a84ff"/></linearGradient></defs><path d="M12 1.5l2.6 7.9 7.9 2.6-7.9 2.6L12 22.5l-2.6-7.9L1.5 12l7.9-2.6z" fill="url(#spark)"/></svg>
-                        <span class="island-text">Сейчас тренируюсь</span>
+                        <span class="island-text" data-i18n="islandText">Currently training</span>
                         <span class="island-tag">ICPC · C++</span>
                     </span>
                 </div>
 
                 <div class="hero-text">
                     <p class="hero-eyebrow">C++ · Python · Django · FastAPI</p>
-                    <h1 class="hero-name"><span>Алтай</span> <span>Абдурахим</span></h1>
-                    <p class="hero-sub">Техлид стартапа из двух человек.</p>
-                    <a href="#projects" class="link-more">Мои проекты ›</a>
+                    <h1 class="hero-name"><span data-i18n="firstName">Altai</span> <span data-i18n="lastName">Abdurakhim</span></h1>
+                    <p class="hero-sub" data-i18n="heroSub">Tech lead at a two-person startup.</p>
+                    <a href="#projects" class="link-more" data-i18n="heroProjects">My projects ›</a>
                 </div>
             </div>
 
             <p class="hero-intro" data-reveal>
-                Студент второго курса IT в Международном университете Центральной Азии.
-                Делаю Python-бэкенд на Django и FastAPI, Telegram-ботов и приложения с ИИ, C++. Сейчас главное для меня — олимпиадное программирование на C++.
+                <span data-i18n="heroIntro">Second-year Information Technology student at the International University of Central Asia. I build Python backends with Django and FastAPI, Telegram bots, AI apps, and C++ projects. My current focus is competitive programming in C++.</span>
             </p>
-            <p class="hero-langs" data-reveal>🇰🇿 казахский · 🇰🇬 кыргызский · 🇷🇺 русский · 🇬🇧 английский</p>
+            <p class="hero-langs" data-reveal data-i18n="languages">🇰🇿 Kazakh · 🇰🇬 Kyrgyz · 🇷🇺 Russian · 🇬🇧 English</p>
 
             <ul class="facts tile" data-reveal>
-                <li><span class="fact-key">Учёба</span><span class="fact-val">Information Technology — International University of Central Asia</span></li>
-                <li><span class="fact-key">Олимпиады</span><span class="fact-val">Участник ICPC NERC — Kyrgyzstan Regional 2026</span></li>
-                <li><span class="fact-key">Статус</span><span class="fact-val status-open"><span class="status-dot" aria-hidden="true"></span>Открыт к работе</span></li>
+                <li><span class="fact-key" data-i18n="factEducation">Education</span><span class="fact-val">Information Technology — International University of Central Asia</span></li>
+                <li><span class="fact-key" data-i18n="factCompetitions">Competitions</span><span class="fact-val" data-i18n="factIcpc">ICPC NERC — Kyrgyzstan Regional 2026 participant</span></li>
+                <li><span class="fact-key" data-i18n="factStatus">Status</span><span class="fact-val status-open"><span class="status-dot" aria-hidden="true"></span><span data-i18n="openToWork">Open to work</span></span></li>
             </ul>
         </header>
 
         <section id="projects" class="section">
             <div class="section-head" data-reveal>
-                <h2 class="section-title">Главные проекты</h2>
-                <p class="section-sub">Сделал сам — и этим пользуются люди.</p>
+                <h2 class="section-title" data-i18n="projectsTitle">Featured projects</h2>
+                <p class="section-sub" data-i18n="projectsSubtitle">Built by me, used by real people.</p>
             </div>
 
             <!-- Слева список проектов, справа панель со скриншотом активного проекта.
@@ -85,14 +90,10 @@
                             </button>
                             <div class="fp-body" id="fp-body-1">
                                 <div class="fp-body-inner">
-                                    <p class="fp-desc">
-                                        Платформа поиска и аренды недвижимости. Настроил интеграцию
-                                        сервисов и деплой (развертывание)
-                                        на боевой сервер — проект работает в проде.
-                                    </p>
+                                    <p class="fp-desc" data-i18n="rentuiDescription">A property search and rental platform. Set up service integrations and deployed it to a production server — the project is live.</p>
                                     <a href="https://www.rentui.it.com/" class="link-more fp-url" target="_blank" rel="noopener">rentui.it.com ›</a>
                                     <div class="fp-card fp-card-inline">
-                                        <img src="assets/shots/rentui.webp" alt="Экраны RentUi: о сервисе, главная, регистрация" loading="lazy">
+                                        <img src="assets/shots/rentui.webp" alt="RentUi screens: about, home page, sign-up" data-i18n-alt="rentuiAlt" loading="lazy">
                                     </div>
                                 </div>
                             </div>
@@ -111,14 +112,10 @@
                             </button>
                             <div class="fp-body" id="fp-body-2">
                                 <div class="fp-body-inner">
-                                    <p class="fp-desc">
-                                        Веб-ресурс с настроенными правами доступа и подключённым
-                                        объектным хранилищем DigitalOcean S3 для управления
-                                        медиафайлами.
-                                    </p>
+                                    <p class="fp-desc" data-i18n="svetDescription">A website with configured access permissions and DigitalOcean S3 object storage for managing media files.</p>
                                     <a href="https://www.nur-as-sunnah.com/" class="link-more fp-url" target="_blank" rel="noopener">nur-as-sunnah.com ›</a>
                                     <div class="fp-card fp-card-inline">
-                                        <img src="assets/shots/svet-sunny.webp" alt="Главная страница nur-as-sunnah.com" loading="lazy">
+                                        <img src="assets/shots/svet-sunny.webp" alt="nur-as-sunnah.com home page" data-i18n-alt="svetAlt" loading="lazy">
                                     </div>
                                 </div>
                             </div>
@@ -137,13 +134,10 @@
                             </button>
                             <div class="fp-body" id="fp-body-3">
                                 <div class="fp-body-inner">
-                                    <p class="fp-desc">
-                                        Сервис по автоматизаций работы склада
-                                        кассиров на базе ИИ
-                                    </p>
+                                    <p class="fp-desc" data-i18n="ansarDescription">An AI-powered service for automating warehouse workflows for cashiers.</p>
                                     <a href="https://gb-ansar.vercel.app/" class="link-more fp-url" target="_blank" rel="noopener">gb-ansar ›</a>
                                     <div class="fp-card fp-card-inline">
-                                        <img src="assets/shots/gb-ansar.webp" alt="Экраны Ansar HomeWear: главная, каталог, карточка товара, заявка" loading="lazy">
+                                        <img src="assets/shots/gb-ansar.webp" alt="Ansar HomeWear screens: home page, catalog, product details, request form" data-i18n-alt="ansarAlt" loading="lazy">
                                     </div>
                                 </div>
                             </div>
@@ -154,9 +148,9 @@
 
                 <div class="fp-panel">
                     <div class="fp-card">
-                        <img class="fp-media is-active" src="assets/shots/rentui.webp" alt="Экраны RentUi: о сервисе, главная, регистрация">
-                        <img class="fp-media" src="assets/shots/svet-sunny.webp" alt="Главная страница nur-as-sunnah.com" aria-hidden="true" loading="lazy">
-                        <img class="fp-media" src="assets/shots/gb-ansar.webp" alt="Экраны Ansar HomeWear: главная, каталог, карточка товара, заявка" aria-hidden="true" loading="lazy">
+                        <img class="fp-media is-active" src="assets/shots/rentui.webp" alt="RentUi screens: about, home page, sign-up" data-i18n-alt="rentuiAlt">
+                        <img class="fp-media" src="assets/shots/svet-sunny.webp" alt="nur-as-sunnah.com home page" data-i18n-alt="svetAlt" aria-hidden="true" loading="lazy">
+                        <img class="fp-media" src="assets/shots/gb-ansar.webp" alt="Ansar HomeWear screens: home page, catalog, product details, request form" data-i18n-alt="ansarAlt" aria-hidden="true" loading="lazy">
                     </div>
                 </div>
             </div>
@@ -164,17 +158,17 @@
 
         <section id="stack" class="section">
             <div class="section-head" data-reveal>
-                <h2 class="section-title">Стек</h2>
-                <p class="section-sub">Языки, фреймворки и инструменты, с которыми я работаю.</p>
+                <h2 class="section-title" data-i18n="stackTitle">Tech stack</h2>
+                <p class="section-sub" data-i18n="stackSubtitle">Languages, frameworks, and tools I work with.</p>
             </div>
 
             <div class="stack-card" data-reveal>
                 <div class="stack-main">
-                    <p class="stack-label">Основной стек</p>
+                    <p class="stack-label" data-i18n="coreStack">Core stack</p>
                     <ul class="stack-main-grid">
-                        <li><img class="app-icon" src="assets/icons/cplusplus.svg" alt=""><b>C++</b><span>Олимпиады</span></li>
-                        <li><img class="app-icon" src="assets/icons/python.svg" alt=""><b>Python</b><span>Основной язык</span></li>
-                        <li><img class="app-icon" src="assets/icons/django.svg" alt=""><b>Django</b><span>Веб-бэкенд</span></li>
+                        <li><img class="app-icon" src="assets/icons/cplusplus.svg" alt=""><b>C++</b><span data-i18n="competitiveProgramming">Competitive programming</span></li>
+                        <li><img class="app-icon" src="assets/icons/python.svg" alt=""><b>Python</b><span data-i18n="primaryLanguage">Primary language</span></li>
+                        <li><img class="app-icon" src="assets/icons/django.svg" alt=""><b>Django</b><span data-i18n="webBackend">Web backend</span></li>
                         <li><img class="app-icon" src="assets/icons/fastapi.svg" alt=""><b>FastAPI</b><span>API</span></li>
                     </ul>
                 </div>
@@ -205,67 +199,53 @@
 
         <section id="now" class="section">
             <div class="section-head" data-reveal>
-                <h2 class="section-title">Сейчас</h2>
-                <p class="section-sub">Главное сейчас — олимпиады.</p>
+                <h2 class="section-title" data-i18n="nowTitle">Now</h2>
+                <p class="section-sub" data-i18n="nowSubtitle">My main focus right now is competitive programming.</p>
             </div>
 
             <a href="https://github.com/Doosi41/olymp" class="focus-card tile" target="_blank" rel="noopener" data-reveal>
                 <img class="app-icon" src="assets/icons/cplusplus.svg" alt="">
                 <span class="focus-text">
-                    <strong>Олимпиадное программирование на C++</strong>
-                    <span>Готовлюсь к ICPC: решения контестов с автотестами и разборами.</span>
-                    <span class="link-more">Решения — в olymp ›</span>
+                    <strong data-i18n="focusTitle">Competitive programming in C++</strong>
+                    <span data-i18n="focusDescription">Preparing for ICPC with contest solutions, tests, and write-ups.</span>
+                    <span class="link-more" data-i18n="focusLink">Solutions on olymp ›</span>
                 </span>
             </a>
         </section>
 
         <section id="log" class="section">
             <div class="section-head" data-reveal>
-                <h2 class="section-title">Активность и достижения</h2>
-                <p class="section-sub">Проекты, команды и контесты.</p>
+                <h2 class="section-title" data-i18n="experienceTitle">Experience &amp; achievements</h2>
+                <p class="section-sub" data-i18n="experienceSubtitle">Projects, teams, and contests.</p>
             </div>
 
             <ol class="log tile">
                 <li class="log-item" data-reveal>
                     <img class="app-icon" src="assets/icons/rentui.svg" alt="">
                     <div class="log-body">
-                        <strong>RentUi (6 месяцев разработки с полного нуля):</strong>
-                        <span>
-                            Прошел путь от старта команды из 12 человек до жесткого фильтра, где в сухом остатке осталось двое.
-                            Довел сложный full-stack проект по поиску и аренде недвижимости до
-                            полноценного продакшена и деплоя на боевой сервер.
-                        </span>
+                        <strong data-i18n="rentuiExperienceTitle">RentUi (6 months of development from scratch)</strong>
+                        <span data-i18n="rentuiExperience">Joined a 12-person team and stayed through a rigorous selection process that left two of us. Took a complex full-stack property search and rental platform all the way to production and deployment.</span>
                     </div>
                 </li>
                 <li class="log-item" data-reveal>
                     <img class="app-icon" src="assets/icons/gb-ansar.svg" alt="">
                     <div class="log-body">
-                        <strong>GBansar / Grand Bazaar (1.5 месяца)</strong>
-                        <span>
-                            С нуля спроектировал и запустил систему автоматизации склада для ритейла.
-                            Залил базу данных на 80+ позиций с пагинацией, внедрил мобильное управление через
-                            Telegram-бота для защиты админки и вывел проект на этап реальной обкатки и использования
-                            кассирами на складе.
-                        </span>
+                        <strong data-i18n="ansarExperienceTitle">GBansar / Grand Bazaar (1.5 months)</strong>
+                        <span data-i18n="ansarExperience">Designed and launched a retail warehouse automation system from scratch. Added a paginated catalog of 80+ items and mobile management through a Telegram bot to secure the admin panel. The system was put into real-world use by warehouse cashiers.</span>
                     </div>
                 </li>
                 <li class="log-item" data-reveal>
                     <img class="app-icon" src="assets/icons/olymp.svg" alt="">
                     <div class="log-body">
-                        <strong>ICPC NERC — Kyrgyzstan Regional (1 ноября 2026)</strong>
-                        <span>
-                            Участник регионального этапа в команде IUCA-6. 
-                            До этого — квалификация 3 октября. Решения и разборы лежат
-                            в репозитории <a href="https://github.com/Doosi41/olymp" target="_blank" rel="noopener">olymp</a>:
-                            30+ задач на C++17 и Python (ICPC, acmp.ru).
-                        </span>
+                        <strong data-i18n="icpcExperienceTitle">ICPC NERC — Kyrgyzstan Regional (November 1, 2026)</strong>
+                        <span><span data-i18n="icpcExperienceBeforeLink">Competed in the regional round with team IUCA-6 after qualifying on October 3. Solutions and write-ups are in the </span><a href="https://github.com/Doosi41/olymp" target="_blank" rel="noopener">olymp</a><span data-i18n="icpcExperienceAfterLink"> repository: 30+ problems in C++17 and Python (ICPC, acmp.ru).</span></span>
                     </div>
                 </li>
                 <li class="log-item" data-reveal>
                     <span class="app-icon app-icon-open" aria-hidden="true"><span class="status-dot"></span></span>
                     <div class="log-body">
-                        <strong>Открыт к предложениям</strong>
-                        <span>Рассматриваю позиции: Backend Django Developer, C++, System Administrator.</span>
+                        <strong data-i18n="availableTitle">Open to opportunities</strong>
+                        <span data-i18n="availableDescription">Interested in Backend Django Developer, C++, and System Administrator roles.</span>
                     </div>
                 </li>
             </ol>
@@ -274,8 +254,8 @@
 
     <footer id="contact" class="footer">
         <div class="section-head" data-reveal>
-            <h2 class="section-title">Контакты</h2>
-            <p class="section-sub">Открыт для новых проектов и вакансий. Пишите — отвечаю быстро.</p>
+            <h2 class="section-title" data-i18n="contactTitle">Contact</h2>
+            <p class="section-sub" data-i18n="contactSubtitle">Open to new projects and opportunities. Get in touch — I reply quickly.</p>
         </div>
 
         <ul class="contacts">
@@ -295,12 +275,12 @@
         </div>
 
         <!-- Плавающая кнопка скачивания резюме -->
-        <a href="resume.pdf" download="Altai_Abdurakhim_CV.pdf" class="resume-fab" aria-label="Скачать резюме в PDF">
+        <a href="resume.pdf" download="Altai_Abdurakhim_CV.pdf" class="resume-fab" aria-label="Download resume as PDF" data-i18n-aria-label="downloadResumeAria">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span>Скачать резюме</span>
+            <span data-i18n="downloadResume">Download resume</span>
         </a>
 
-        <p class="copyright">© <span id="year"></span> Алтай Абдурахим</p>
+        <p class="copyright">© <span id="year"></span> <span data-i18n="name">Altai Abdurakhim</span></p>
     </footer>
 
     <script src="script.js"></script>

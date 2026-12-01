@@ -1,3 +1,166 @@
+const translations = {
+    en: {
+        pageTitle: 'Altai Abdurakhim — Python Backend, Telegram Bots & AI Apps',
+        pageDescription: 'Portfolio of Altai Abdurakhim: startup tech lead, Python backend with Django and FastAPI, Telegram bots and AI apps. ICPC NERC — Kyrgyzstan Regional 2026 participant.',
+        language: 'Language',
+        navProjects: 'Projects',
+        navStack: 'Stack',
+        navNow: 'Now',
+        navExperience: 'Experience',
+        navContact: 'Contact',
+        islandText: 'Currently training',
+        firstName: 'Altai',
+        lastName: 'Abdurakhim',
+        heroSub: 'Tech lead at a two-person startup.',
+        heroProjects: 'My projects ›',
+        heroIntro: 'Second-year Information Technology student at the International University of Central Asia. I build Python backends with Django and FastAPI, Telegram bots, AI apps, and C++ projects. My current focus is competitive programming in C++.',
+        languages: '🇰🇿 Kazakh · 🇰🇬 Kyrgyz · 🇷🇺 Russian · 🇬🇧 English',
+        factEducation: 'Education',
+        factCompetitions: 'Competitions',
+        factIcpc: 'ICPC NERC — Kyrgyzstan Regional 2026 participant',
+        factStatus: 'Status',
+        openToWork: 'Open to work',
+        projectsTitle: 'Featured projects',
+        projectsSubtitle: 'Built by me, used by real people.',
+        rentuiDescription: 'A property search and rental platform. Set up service integrations and deployed it to a production server — the project is live.',
+        rentuiAlt: 'RentUi screens: about, home page, sign-up',
+        svetDescription: 'A website with configured access permissions and DigitalOcean S3 object storage for managing media files.',
+        svetAlt: 'nur-as-sunnah.com home page',
+        ansarDescription: 'An AI-powered service for automating warehouse workflows for cashiers.',
+        ansarAlt: 'Ansar HomeWear screens: home page, catalog, product details, request form',
+        stackTitle: 'Tech stack',
+        stackSubtitle: 'Languages, frameworks, and tools I work with.',
+        coreStack: 'Core stack',
+        competitiveProgramming: 'Competitive programming',
+        primaryLanguage: 'Primary language',
+        webBackend: 'Web backend',
+        nowTitle: 'Now',
+        nowSubtitle: 'My main focus right now is competitive programming.',
+        focusTitle: 'Competitive programming in C++',
+        focusDescription: 'Preparing for ICPC with contest solutions, tests, and write-ups.',
+        focusLink: 'Solutions on olymp ›',
+        experienceTitle: 'Experience & achievements',
+        experienceSubtitle: 'Projects, teams, and contests.',
+        rentuiExperienceTitle: 'RentUi (6 months of development from scratch)',
+        rentuiExperience: 'Joined a 12-person team and stayed through a rigorous selection process that left two of us. Took a complex full-stack property search and rental platform all the way to production and deployment.',
+        ansarExperienceTitle: 'GBansar / Grand Bazaar (1.5 months)',
+        ansarExperience: 'Designed and launched a retail warehouse automation system from scratch. Added a paginated catalog of 80+ items and mobile management through a Telegram bot to secure the admin panel. The system was put into real-world use by warehouse cashiers.',
+        icpcExperienceTitle: 'ICPC NERC — Kyrgyzstan Regional (November 1, 2026)',
+        icpcExperienceBeforeLink: 'Competed in the regional round with team IUCA-6 after qualifying on October 3. Solutions and write-ups are in the ',
+        icpcExperienceAfterLink: ' repository: 30+ problems in C++17 and Python (ICPC, acmp.ru).',
+        availableTitle: 'Open to opportunities',
+        availableDescription: 'Interested in Backend Django Developer, C++, and System Administrator roles.',
+        contactTitle: 'Contact',
+        contactSubtitle: 'Open to new projects and opportunities. Get in touch — I reply quickly.',
+        downloadResume: 'Download resume',
+        downloadResumeAria: 'Download resume as PDF',
+        name: 'Altai Abdurakhim'
+    },
+    ru: {
+        pageTitle: 'Алтай Абдурахим — Python-бэкенд, Telegram-боты и приложения с ИИ',
+        pageDescription: 'Портфолио Алтая Абдурахима: техлид стартапа, Python-бэкенд на Django и FastAPI, Telegram-боты и приложения с ИИ. Участник ICPC NERC — Kyrgyzstan Regional 2026.',
+        language: 'Язык',
+        navProjects: 'Проекты',
+        navStack: 'Стек',
+        navNow: 'Сейчас',
+        navExperience: 'Опыт',
+        navContact: 'Контакты',
+        islandText: 'Сейчас тренируюсь',
+        firstName: 'Алтай',
+        lastName: 'Абдурахим',
+        heroSub: 'Техлид стартапа из двух человек.',
+        heroProjects: 'Мои проекты ›',
+        heroIntro: 'Студент второго курса IT в Международном университете Центральной Азии. Делаю Python-бэкенд на Django и FastAPI, Telegram-ботов, приложения с ИИ и проекты на C++. Сейчас главное для меня — олимпиадное программирование на C++.',
+        languages: '🇰🇿 казахский · 🇰🇬 кыргызский · 🇷🇺 русский · 🇬🇧 английский',
+        factEducation: 'Учёба',
+        factCompetitions: 'Олимпиады',
+        factIcpc: 'Участник ICPC NERC — Kyrgyzstan Regional 2026',
+        factStatus: 'Статус',
+        openToWork: 'Открыт к работе',
+        projectsTitle: 'Главные проекты',
+        projectsSubtitle: 'Сделал сам — и этим пользуются люди.',
+        rentuiDescription: 'Платформа поиска и аренды недвижимости. Настроил интеграцию сервисов и развернул проект на боевом сервере — он работает в продакшене.',
+        rentuiAlt: 'Экраны RentUi: о сервисе, главная страница, регистрация',
+        svetDescription: 'Веб-ресурс с настроенными правами доступа и подключённым объектным хранилищем DigitalOcean S3 для управления медиафайлами.',
+        svetAlt: 'Главная страница nur-as-sunnah.com',
+        ansarDescription: 'Сервис на базе ИИ для автоматизации складских процессов кассиров.',
+        ansarAlt: 'Экраны Ansar HomeWear: главная, каталог, карточка товара, форма заявки',
+        stackTitle: 'Стек',
+        stackSubtitle: 'Языки, фреймворки и инструменты, с которыми я работаю.',
+        coreStack: 'Основной стек',
+        competitiveProgramming: 'Олимпиадное программирование',
+        primaryLanguage: 'Основной язык',
+        webBackend: 'Веб-бэкенд',
+        nowTitle: 'Сейчас',
+        nowSubtitle: 'Главное сейчас — олимпиадное программирование.',
+        focusTitle: 'Олимпиадное программирование на C++',
+        focusDescription: 'Готовлюсь к ICPC: решения контестов с тестами и разборами.',
+        focusLink: 'Решения — в olymp ›',
+        experienceTitle: 'Активность и достижения',
+        experienceSubtitle: 'Проекты, команды и контесты.',
+        rentuiExperienceTitle: 'RentUi (6 месяцев разработки с нуля)',
+        rentuiExperience: 'Прошёл путь от команды из 12 человек до финального этапа отбора, после которого нас осталось двое. Довёл сложный full-stack проект по поиску и аренде недвижимости до продакшена и развернул его на боевом сервере.',
+        ansarExperienceTitle: 'GBansar / Grand Bazaar (1,5 месяца)',
+        ansarExperience: 'С нуля спроектировал и запустил систему автоматизации склада для ритейла. Добавил каталог с пагинацией на 80+ позиций и мобильное управление через Telegram-бота для защиты админки. Системой пользуются кассиры на складе.',
+        icpcExperienceTitle: 'ICPC NERC — Kyrgyzstan Regional (1 ноября 2026)',
+        icpcExperienceBeforeLink: 'Участник регионального этапа в команде IUCA-6 после квалификации 3 октября. Решения и разборы находятся в репозитории ',
+        icpcExperienceAfterLink: ': 30+ задач на C++17 и Python (ICPC, acmp.ru).',
+        availableTitle: 'Открыт к предложениям',
+        availableDescription: 'Рассматриваю позиции Backend Django Developer, C++ и System Administrator.',
+        contactTitle: 'Контакты',
+        contactSubtitle: 'Открыт для новых проектов и вакансий. Пишите — отвечаю быстро.',
+        downloadResume: 'Скачать резюме',
+        downloadResumeAria: 'Скачать резюме в PDF',
+        name: 'Алтай Абдурахим'
+    }
+};
+
+function setLanguage(language) {
+    const dictionary = translations[language];
+    if (!dictionary) throw new Error(`Unsupported language: ${language}`);
+
+    document.documentElement.lang = language;
+
+    document.querySelectorAll('[data-i18n]').forEach((element) => {
+        const translation = dictionary[element.dataset.i18n];
+        if (translation === undefined) throw new Error(`Missing ${language} translation: ${element.dataset.i18n}`);
+        element.textContent = translation;
+    });
+
+    document.querySelectorAll('[data-i18n-content]').forEach((element) => {
+        const key = element.dataset.i18nContent;
+        const translation = dictionary[key];
+        if (translation === undefined) throw new Error(`Missing ${language} translation: ${key}`);
+        element.setAttribute('content', translation);
+    });
+
+    document.querySelectorAll('[data-i18n-aria-label]').forEach((element) => {
+        const key = element.dataset.i18nAriaLabel;
+        const translation = dictionary[key];
+        if (translation === undefined) throw new Error(`Missing ${language} translation: ${key}`);
+        element.setAttribute('aria-label', translation);
+    });
+
+    document.querySelectorAll('[data-i18n-alt]').forEach((element) => {
+        const key = element.dataset.i18nAlt;
+        const translation = dictionary[key];
+        if (translation === undefined) throw new Error(`Missing ${language} translation: ${key}`);
+        element.setAttribute('alt', translation);
+    });
+
+    document.querySelectorAll('[data-language]').forEach((button) => {
+        const isActive = button.dataset.language === language;
+        button.classList.toggle('is-active', isActive);
+        button.setAttribute('aria-pressed', String(isActive));
+    });
+}
+
+document.querySelectorAll('[data-language]').forEach((button) => {
+    button.addEventListener('click', () => setLanguage(button.dataset.language));
+});
+
+setLanguage('en');
+
 // Год в подвале
 document.getElementById('year').textContent = new Date().getFullYear();
 
