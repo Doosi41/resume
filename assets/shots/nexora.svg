@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title description">
+  <title id="title">Nexora retail app preview</title>
+  <desc id="description">Illustrated desktop interface for a small retail business product catalog.</desc>
+  <rect width="1200" height="800" fill="#f3f5f7"/>
+  <rect width="1200" height="800" rx="28" fill="#f3f5f7"/>
+  <rect width="238" height="800" rx="28" fill="#20201f"/>
+  <path d="M210 0h28v800h-28z" fill="#20201f"/>
+  <rect x="28" y="28" width="44" height="44" rx="11" fill="#365c78"/>
+  <path d="M40 60V40h5l10 13V40h5v20h-5L45 47v13z" fill="#fff"/>
+  <text x="84" y="57" fill="#fff" font-family="Arial, sans-serif" font-size="25" font-weight="700">Nexora</text>
+  <text x="32" y="116" fill="#8f969d" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">WORKSPACE</text>
+  <rect x="20" y="137" width="194" height="48" rx="10" fill="#343a3f"/>
+  <rect x="36" y="153" width="14" height="14" rx="3" fill="none" stroke="#dce8f0" stroke-width="2"/>
+  <text x="62" y="169" fill="#fff" font-family="Arial, sans-serif" font-size="17" font-weight="600">Products</text>
+  <g fill="#b9bec3" font-family="Arial, sans-serif" font-size="16">
+    <text x="62" y="225">Home</text>
+    <text x="62" y="281">Sales</text>
+    <text x="62" y="337">Inventory</text>
+    <text x="62" y="393">Receiving</text>
+    <text x="62" y="449">Employees</text>
+  </g>
+  <g fill="none" stroke="#92999f" stroke-width="2">
+    <path d="M36 210h15v14H36zM36 266h15v14H36zM36 322h15v14H36zM36 378h15v14H36zM36 434h15v14H36z"/>
+  </g>
+  <circle cx="48" cy="750" r="18" fill="#365c78"/>
+  <text x="48" y="756" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="14" font-weight="700">A</text>
+  <text x="78" y="747" fill="#fff" font-family="Arial, sans-serif" font-size="14" font-weight="600">Workspace</text>
+  <text x="78" y="767" fill="#9ea4aa" font-family="Arial, sans-serif" font-size="12">Local business</text>
+  <text x="278" y="66" fill="#171a1c" font-family="Arial, sans-serif" font-size="30" font-weight="700">Product catalog</text>
+  <text x="278" y="96" fill="#68717a" font-family="Arial, sans-serif" font-size="16">Manage products, prices and barcodes</text>
+  <rect x="980" y="38" width="184" height="48" rx="9" fill="#365c78"/>
+  <text x="1072" y="68" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="15" font-weight="700">+ Add product</text>
+  <rect x="278" y="126" width="886" height="82" rx="13" fill="#fff" stroke="#d6dbe0"/>
+  <text x="302" y="158" fill="#68717a" font-family="Arial, sans-serif" font-size="13" font-weight="700">PRODUCT CATALOG</text>
+  <text x="302" y="188" fill="#171a1c" font-family="Arial, sans-serif" font-size="23" font-weight="700">Manage retail goods</text>
+  <text x="602" y="158" fill="#68717a" font-family="Arial, sans-serif" font-size="13" font-weight="700">WORKFLOW</text>
+  <text x="602" y="188" fill="#171a1c" font-family="Arial, sans-serif" font-size="17" font-weight="600">Inventory · Receiving · Sales</text>
+  <rect x="278" y="228" width="886" height="512" rx="13" fill="#fff" stroke="#d6dbe0"/>
+  <rect x="302" y="250" width="420" height="46" rx="8" fill="#f1f3f5"/>
+  <circle cx="323" cy="272" r="7" fill="none" stroke="#68717a" stroke-width="2"/>
+  <path d="m328 277 6 6" stroke="#68717a" stroke-width="2" stroke-linecap="round"/>
+  <text x="348" y="278" fill="#68717a" font-family="Arial, sans-serif" font-size="15">Search by name, ID or barcode</text>
+  <text x="304" y="332" fill="#68717a" font-family="Arial, sans-serif" font-size="13" font-weight="700">PRODUCT</text>
+  <text x="700" y="332" fill="#68717a" font-family="Arial, sans-serif" font-size="13" font-weight="700">CATEGORY</text>
+  <text x="900" y="332" fill="#68717a" font-family="Arial, sans-serif" font-size="13" font-weight="700">PRICE</text>
+  <text x="1030" y="332" fill="#68717a" font-family="Arial, sans-serif" font-size="13" font-weight="700">BARCODE</text>
+  <path d="M302 350h838M302 430h838M302 510h838M302 590h838M302 670h838" stroke="#e5e8eb"/>
+  <g fill="#171a1c" font-family="Arial, sans-serif" font-size="15">
+    <text x="304" y="397">Red Bull Energy Drink 250 ml</text>
+    <text x="700" y="397">Energy drinks</text>
+    <text x="900" y="397">85</text>
+    <text x="1030" y="397">0000000000017</text>
+    <text x="304" y="477">Coca-Cola 500 ml</text>
+    <text x="700" y="477">Drinks</text>
+    <text x="900" y="477">70</text>
+    <text x="1030" y="477">0000000000024</text>
+    <text x="304" y="557">Still water 500 ml</text>
+    <text x="700" y="557">Drinks</text>
+    <text x="900" y="557">35</text>
+    <text x="1030" y="557">0000000000031</text>
+    <text x="304" y="637">Milk chocolate 50 g</text>
+    <text x="700" y="637">Sweets</text>
+    <text x="900" y="637">95</text>
+    <text x="1030" y="637">0000000000048</text>
+  </g>
+  <text x="302" y="712" fill="#68717a" font-family="Arial, sans-serif" font-size="13">Desktop-first retail operations · C++20 · Qt 6 · SQLite</text>
+</svg>
