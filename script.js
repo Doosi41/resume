@@ -174,6 +174,14 @@ function setLanguage(language) {
         element.setAttribute('alt', translation);
     });
 
+    // Кнопка «Скачать резюме»: у каждого языка свой файл
+    const resumeButton = document.querySelector('.resume-fab');
+    if (resumeButton) {
+        const suffix = language === 'ru' ? 'RU' : 'EN';
+        resumeButton.href = language === 'ru' ? 'resume.pdf' : 'resume-en.pdf';
+        resumeButton.setAttribute('download', `Altai_Abdurakhim_CV_${suffix}.pdf`);
+    }
+
     document.querySelectorAll('[data-language]').forEach((button) => {
         const isActive = button.dataset.language === language;
         button.classList.toggle('is-active', isActive);
@@ -211,7 +219,13 @@ if ('IntersectionObserver' in window) {
             entry.target.classList.toggle('in', entry.isIntersecting);
         });
     }, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
-    reveal.forEach((el) => io.observe(el));
+
+    // Стартуем через два кадра: браузер успевает нарисовать скрытое состояние,
+    // поэтому первый экран тоже проявляется с анимацией, а не сразу.
+    requestAnimationFrame(() => {
+        requestAnimationFrame(() => reveal.forEach((el) => io.observe(el)));
+    });
+    window.__revealReady = true;
 } else {
     reveal.forEach((el) => el.classList.add('in'));
 }

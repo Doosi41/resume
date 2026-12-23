@@ -612,7 +612,8 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--pad-x); }
 /* ---- Плавающая кнопка «Скачать резюме» ---- */
 .resume-fab {
     position: fixed;
-    right: 1.5rem;
+    /* Кнопка стоит по краю контента, а не экрана: на широком мониторе не прижимается вправо */
+    right: max(1.5rem, calc((100% - var(--maxw)) / 2 + var(--pad-x)));
     bottom: 1.5rem;
     z-index: 200;
     display: inline-flex;
@@ -643,6 +644,21 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--pad-x); }
 .js [data-reveal="right"] { transform: translateX(30px); }
 .js [data-reveal="scale"] { transform: scale(0.92) translateY(14px); }
 .js [data-reveal].in { opacity: 1; transform: none; }
+
+/* ---- «Включение» первого экрана: плитка загорается как погасший экран ---- */
+.js [data-reveal="on"] {
+    opacity: 0;
+    transform: scale(0.965);
+    filter: brightness(0.15) saturate(0.4);
+    transition: opacity 0.75s ease-out var(--rd, 0ms),
+                transform 1s cubic-bezier(0.22, 0.61, 0.36, 1) var(--rd, 0ms),
+                filter 0.85s ease-out var(--rd, 0ms);
+}
+.js [data-reveal="on"].in {
+    opacity: 1;
+    transform: none;
+    filter: none;
+}
 
 /* Подъём карточек при наведении — только там, где есть мышь */
 @media (hover: hover) {
@@ -719,7 +735,8 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--pad-x); }
 
 @media (prefers-reduced-motion: reduce) {
     * { animation: none !important; transition: none !important; }
-    .js [data-reveal] { opacity: 1; transform: none; }
+    .js [data-reveal],
+    .js [data-reveal="on"] { opacity: 1; transform: none; filter: none; }
     html { scroll-behavior: auto; }
 }
 
@@ -728,7 +745,8 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--pad-x); }
     html, body { background: #fff !important; color: #111 !important; }
     .navbar, .resume-fab, .scroll-progress, .island, .hero-photo, .hero-shade, .hero-glow, .hero-ring,
     .fp-panel, .fp-card-inline, .quote-card, .chevron { display: none !important; }
-    .js [data-reveal] { opacity: 1 !important; transform: none !important; }
+    .js [data-reveal],
+    .js [data-reveal="on"] { opacity: 1 !important; transform: none !important; filter: none !important; }
     .hero-card { aspect-ratio: auto; background: none; animation: none; }
     .hero-text { max-width: none; padding: 0; }
     .hero-eyebrow, .hero-name span, .section-title {
