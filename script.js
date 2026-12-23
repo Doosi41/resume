@@ -190,21 +190,51 @@ setLanguage('en');
 // Год в подвале
 document.getElementById('year').textContent = new Date().getFullYear();
 
-// Появление элементов при прокрутке
+// Ступенчатое появление для групп: контакты, стек, опыт
+[
+    ['.contacts > li', 70],
+    ['.stack-main-grid > li', 90],
+    ['.stack-grid > li', 28],
+    ['.log-item', 60]
+].forEach(([selector, step]) => {
+    document.querySelectorAll(selector).forEach((el, i) => {
+        if (!el.hasAttribute('data-reveal')) el.setAttribute('data-reveal', 'scale');
+        if (!el.style.transitionDelay) el.style.setProperty('--rd', `${i * step}ms`);
+    });
+});
+
+// Появление элементов при прокрутке: анимация повторяется при возврате
 const reveal = document.querySelectorAll('[data-reveal]');
 if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver((entries, obs) => {
+    const io = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('in');
-                obs.unobserve(entry.target);
-            }
+            entry.target.classList.toggle('in', entry.isIntersecting);
         });
-    }, { threshold: 0.15 });
+    }, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
     reveal.forEach((el) => io.observe(el));
 } else {
     reveal.forEach((el) => el.classList.add('in'));
 }
+
+// Полоса прогресса прокрутки и тень навигации
+const progressBar = document.querySelector('.scroll-progress');
+const navbar = document.querySelector('.navbar');
+let scrollFrame = false;
+
+function updateScroll() {
+    scrollFrame = false;
+    const max = document.documentElement.scrollHeight - innerHeight;
+    const ratio = max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 0;
+    if (progressBar) progressBar.style.setProperty('--sp', ratio.toFixed(4));
+    if (navbar) navbar.classList.toggle('is-scrolled', scrollY > 8);
+}
+
+addEventListener('scroll', () => {
+    if (scrollFrame) return;
+    scrollFrame = true;
+    requestAnimationFrame(updateScroll);
+}, { passive: true });
+updateScroll();
 // Проекты: клик по пункту делает его активным и меняет скриншот в панели
 const fpItems = document.querySelectorAll('[data-fp-item]');
 const fpMedia = document.querySelectorAll('.fp-media');
