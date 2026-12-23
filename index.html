@@ -10,9 +10,12 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- Inter — запасной шрифт там, где нет SF Pro (Windows, Android) -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <!-- Класс js: без скриптов блоки остаются видимыми -->
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
     <nav class="navbar">
         <a href="#top" class="logo">ab.dussi</a>
         <ul class="nav-links">
@@ -378,6 +381,6 @@
         <p class="copyright">© <span id="year"></span> <span data-i18n="name">Altai Abdurakhim</span></p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=6"></script>
 </body>
 </html>
