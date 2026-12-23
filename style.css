@@ -6,8 +6,8 @@
     --hairline:  rgba(255, 255, 255, 0.08);
     --ink:       #f5f5f7;
     --ink-2:     #c7c7cc;
-    --ink-soft:  #86868b;
-    --ink-faint: #636366;
+    --ink-soft:  #a1a1a6;
+    --ink-faint: #8e8e93;
     --blue:      #2997ff;
     --blue-fill: #0a84ff;
     --cyan:      #64d2ff;
@@ -291,7 +291,7 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--pad-x); }
     line-height: 1.6;
     color: var(--ink-2);
 }
-.hero-langs { text-align: center; font-size: 0.85rem; color: var(--ink-soft); }
+.hero-langs { text-align: center; font-size: 0.92rem; letter-spacing: 0.01em; color: #b4b4b9; }
 
 /* Короткие факты — сгруппированный список как в «Настройках» iOS */
 .facts { margin-top: 1.75rem; padding: 0 1.4rem; }
@@ -322,7 +322,7 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--pad-x); }
     background-clip: text;
     color: transparent;
 }
-.section-sub { margin-top: 0.35rem; font-size: clamp(1rem, 1.6vw, 1.2rem); font-weight: 500; color: #8e8e93; }
+.section-sub { margin-top: 0.35rem; font-size: clamp(1rem, 1.6vw, 1.2rem); font-weight: 500; color: #a1a1a6; }
 
 /* ---- Проекты: строки-плитки слева, панель со скриншотом справа ---- */
 .fp {
