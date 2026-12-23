@@ -49,7 +49,13 @@ ul, ol { list-style: none; }
     border-radius: 28px;
 }
 
-.app-icon { width: 56px; height: 56px; flex-shrink: 0; border-radius: 22.5%; }
+.app-icon {
+    width: 56px;
+    height: 56px;
+    flex-shrink: 0;
+    border-radius: 22.5%;
+    transition: transform 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+}
 
 .ai-text, .titanium {
     width: fit-content;
@@ -336,9 +342,14 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--pad-x); }
 .fp-item {
     padding: 1rem 1.1rem;
     cursor: pointer;
-    transition: border-color 0.2s, background 0.2s;
+    transition: border-color 0.2s, background 0.2s,
+                transform 0.28s cubic-bezier(0.4, 0, 0.2, 1),
+                box-shadow 0.28s cubic-bezier(0.4, 0, 0.2, 1);
 }
-.fp-item:hover { border-color: rgba(255, 255, 255, 0.18); }
+.fp-item:hover {
+    border-color: rgba(255, 255, 255, 0.22);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+}
 .fp-item.is-active {
     border-color: rgba(255, 255, 255, 0.24);
     background: linear-gradient(180deg, #1e1e21, #050505);
@@ -468,9 +479,13 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--pad-x); }
     gap: 1.6rem;
     padding: 1.75rem 2rem;
     border-radius: 32px;
-    transition: border-color 0.2s;
+    transition: border-color 0.2s, transform 0.28s cubic-bezier(0.4, 0, 0.2, 1),
+                box-shadow 0.28s cubic-bezier(0.4, 0, 0.2, 1);
 }
-.focus-card:hover { border-color: rgba(255, 255, 255, 0.22); }
+.focus-card:hover {
+    border-color: rgba(255, 255, 255, 0.22);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+}
 .focus-card .app-icon { width: 88px; height: 88px; }
 .focus-text { display: flex; flex-direction: column; gap: 0.35rem; }
 .focus-text strong { font-size: clamp(1.3rem, 2.8vw, 2rem); font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; }
@@ -526,9 +541,13 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--pad-x); }
     gap: 0.9rem;
     padding: 0.85rem 1rem;
     border-radius: 24px;
-    transition: border-color 0.2s;
+    transition: border-color 0.2s, transform 0.28s cubic-bezier(0.4, 0, 0.2, 1),
+                box-shadow 0.28s cubic-bezier(0.4, 0, 0.2, 1);
 }
-.contact-link:hover { border-color: rgba(255, 255, 255, 0.22); }
+.contact-link:hover {
+    border-color: rgba(255, 255, 255, 0.22);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+}
 .contact-link .app-icon { width: 48px; height: 48px; }
 .contact-text { display: flex; flex: 1; flex-direction: column; min-width: 0; }
 .contact-text b { font-size: 1.05rem; font-weight: 600; }
