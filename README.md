@@ -13,7 +13,7 @@
 
 <br>
 
-<img src="assets/en/stats.svg" alt="Launched 3 projects: RentUi, Svet Sunny, Ansar HomeWear. In the RentUi team, in 6 months I went from 12 people to the final two. Ansar HomeWear — from zero to launch in 1.5 months. 80+ items in the catalog." width="100%">
+<img src="assets/en/stats.svg" alt="Launched 3 projects: RentUi, Svet Sunny, Ansar HomeWear. RentUi — 2 years of development and still ongoing; in the team I went from 12 people to the final two. Ansar HomeWear — from zero to launch in 1.5 months. 80+ items in the catalog." width="100%">
 
 <br>
 <br>
@@ -46,7 +46,7 @@
 <a name="experience"></a>
 <img src="assets/en/titles/experience.svg" alt="Experience" width="100%">
 
-<img src="assets/en/experience.svg" alt="RentUi, 6 months: full-stack development, integrations and deploy; from a team of 12 people I made it to the final two. Ansar HomeWear / Grand Bazaar, 1.5 months: built warehouse automation from zero, 80+ items, Telegram bot, cashiers use the project. Now: open to work — Backend / Django Developer, Project Manager." width="100%">
+<img src="assets/en/experience.svg" alt="RentUi, 2 years of development and still ongoing: full-stack development, integrations and deploy; from a team of 12 people I made it to the final two. Ansar HomeWear / Grand Bazaar, 1.5 months: built warehouse automation from zero, 80+ items, Telegram bot, cashiers use the project. Now: open to work — Backend / Django Developer, Project Manager." width="100%">
 
 <br>
 <br>

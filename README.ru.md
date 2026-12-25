@@ -13,7 +13,7 @@
 
 <br>
 
-<img src="assets/stats.svg" alt="Довёл до запуска 3 проекта: RentUi, Svet Sunny, Ansar HomeWear. В команде RentUi за 6 месяцев из 12 человек дошёл до финальных двух. Ansar HomeWear — с нуля до склада за 1,5 месяца. 80+ позиций в каталоге." width="100%">
+<img src="assets/stats.svg" alt="Довёл до запуска 3 проекта: RentUi, Svet Sunny, Ansar HomeWear. RentUi — 2 года разработки, продолжаю развивать; в команде из 12 человек дошёл до финальных двух. Ansar HomeWear — с нуля до склада за 1,5 месяца. 80+ позиций в каталоге." width="100%">
 
 <br>
 <br>
@@ -46,7 +46,7 @@
 <a name="experience"></a>
 <img src="assets/titles/experience.svg" alt="Опыт" width="100%">
 
-<img src="assets/experience.svg" alt="RentUi, 6 месяцев: full-stack разработка, интеграции и деплой, из команды в 12 человек дошёл до финальных двух. Ansar HomeWear / Grand Bazaar, 1,5 месяца: с нуля запустил автоматизацию склада, 80+ позиций, Telegram-бот, проектом пользуются кассиры. Сейчас: открыт к работе — Backend / Django Developer, Project Manager." width="100%">
+<img src="assets/experience.svg" alt="RentUi, 2 года разработки, продолжаю развивать: full-stack разработка, интеграции и деплой, из команды в 12 человек дошёл до финальных двух. Ansar HomeWear / Grand Bazaar, 1,5 месяца: с нуля запустил автоматизацию склада, 80+ позиций, Telegram-бот, проектом пользуются кассиры. Сейчас: открыт к работе — Backend / Django Developer, Project Manager." width="100%">
 
 <br>
 <br>
