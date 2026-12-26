@@ -46,7 +46,7 @@
 <a name="experience"></a>
 <img src="assets/en/titles/experience.svg" alt="Experience" width="100%">
 
-<img src="assets/en/experience.svg" alt="RentUi, 2 years of development and still ongoing: full-stack development, integrations and deploy; from a team of 12 people I made it to the final two. Ansar HomeWear / Grand Bazaar, 1.5 months: built warehouse automation from zero, 80+ items, Telegram bot, cashiers use the project. Now: open to work — Backend / Django Developer, Project Manager." width="100%">
+<img src="assets/en/experience.svg" alt="Certificates: Coursera — Frontend development. RentUi, 2 years of development and still ongoing: full-stack development, integrations and deploy; from a team of 12 people I made it to the final two. Ansar HomeWear / Grand Bazaar, 1.5 months: built warehouse automation from zero, 80+ items, Telegram bot, cashiers use the project. Now: open to work — Backend / Django Developer, Project Manager." width="100%">
 
 <br>
 <br>
